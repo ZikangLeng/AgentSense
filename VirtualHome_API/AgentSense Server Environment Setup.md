@@ -241,7 +241,7 @@ Replace `<PID>` with the process ID corresponding to the `Xvfb` instance.
 
 ### 2. Generate an AgentSense activity script using the script-generation pipeline.
 
-- Refer to the provided [**AgentSense: Generating Daily Household Activity Scripts Using Large Language Models**](https://www.notion.so/AgentSense-Generating-Daily-Household-Activity-Scripts-Using-Large-Language-Models-2d7d5ba10f4080ad8983f8f3e867e90f?pvs=21) for detailed instructions.
+- Refer to the provided [**AgentSense: Generating Daily Household Activity Scripts Using Large Language Models**](https://github.com/ZikangLeng/AgentSense/blob/main/AgentSense_pipeline/AgentSense%20Generating%20Daily%20Household%20Activity.md) for detailed instructions.
 - The script file should be generated in **Step 9** of the script-generation pipeline, and the filename should follow the format below:
 
 ```
