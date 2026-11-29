@@ -96,7 +96,7 @@ The gains are largest when real data is scarce.
    - Go to `VirtualHome_API/`.
    - Download the Unity simulator from [Google Drive](https://drive.google.com/file/d/1HyOcPDV6_eLiwbCfMTYrj98he2Sqa5Fs/view?usp=sharing) and extract it into `VirtualHome_API/exe/`.
    - Set up the environment and run the simulation (step 10).
-   - [Detailed guide](./VirtualHome_API/AgentSense%20Server%20Environment%20Setup%20and%20Synthetic%20%202d6d5ba10f4080939e12ef9eff360f2d.md)
+   - [Detailed guide](https://github.com/ZikangLeng/AgentSense/blob/main/VirtualHome_API/AgentSense%20Server%20Environment%20Setup.md)
 
 ## News
 
