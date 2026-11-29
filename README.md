@@ -91,7 +91,7 @@ The gains are largest when real data is scarce.
 
 1. **LLM pipeline**
    - Go to `AgentSense_pipeline/` and run the notebooks in order (step 1 to step 9).
-   - [Detailed guide](./AgentSense_pipeline/AgentSense%20Generating%20Daily%20Household%20Activity%20Scr%202d7d5ba10f4080ad8983f8f3e867e90f.md)
+   - [Detailed guide](https://github.com/ZikangLeng/AgentSense/blob/main/AgentSense_pipeline/AgentSense%20Generating%20Daily%20Household%20Activity.md)
 2. **Simulator**
    - Go to `VirtualHome_API/`.
    - Download the Unity simulator from [Google Drive](https://drive.google.com/file/d/1HyOcPDV6_eLiwbCfMTYrj98he2Sqa5Fs/view?usp=sharing) and extract it into `VirtualHome_API/exe/`.
